@@ -33,6 +33,7 @@ export default function Hero() {
     <section id="home" className="hero">
       <div className="container hero-grid">
         <div className="hero-copy">
+<<<<<<< HEAD
           <p className="hero-tag"><span className="pulse" /> TERVOLIO TECHNOLOGIES · IDEAS INTO IMPACT</p>
           <h1>Your Vision.<br />Our Technology.<br /><em>Real Digital Impact.</em></h1>
           <p className="lead">
@@ -42,6 +43,17 @@ export default function Hero() {
           <div className="actions">
             <a className="btn btn-primary" href="#contact">Get Started <span aria-hidden="true">↗</span></a>
             <a className="btn btn-ghost" href="#services">Explore Services</a>
+=======
+          <p className="hero-tag"><span className="pulse" /> Ideas Into Impact.</p>
+          <h1>We Turn Ideas Into Digital Products.</h1>
+          <p className="lead">
+            Tervolio Technologies designs and builds websites, custom software and
+            AI-powered applications for small businesses, startups and individuals.
+          </p>
+          <div className="actions">
+            <a className="btn btn-primary" href="#contact">Start a Project</a>
+            <a className="btn btn-ghost" href="#projects">Explore Our Work</a>
+>>>>>>> 4fa2ab82fc4df8a023aba5ca3965520bd85e96ff
           </div>
         </div>
         <HeroVisual />

@@ -25,6 +25,7 @@ export default function Footer() {
           <h2>Services</h2>
           <ul>{SERVICES.map((s) => <li key={s.title}><a href="#services">{s.title}</a></li>)}</ul>
         </div>
+<<<<<<< HEAD
         <div>
           <h2>More</h2>
           <ul>
@@ -32,6 +33,8 @@ export default function Footer() {
             <li><a href="mailto:tervolio.technologies@gmail.com">tervolio.technologies@gmail.com</a></li>
           </ul>
         </div>
+=======
+>>>>>>> 4fa2ab82fc4df8a023aba5ca3965520bd85e96ff
         {SOCIALS.length > 0 && (
           <div>
             <h2>Follow</h2>
@@ -44,8 +47,12 @@ export default function Footer() {
         )}
       </div>
       <div className="container footer-base">
+<<<<<<< HEAD
         <span>&copy; {new Date().getFullYear()} Tervolio Technologies. All rights reserved.</span>
         <span>Ideas Into Impact.</span>
+=======
+        &copy; {new Date().getFullYear()} Tervolio Technologies. All rights reserved.
+>>>>>>> 4fa2ab82fc4df8a023aba5ca3965520bd85e96ff
       </div>
     </footer>
   )

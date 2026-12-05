@@ -3,7 +3,11 @@ import { SERVICES } from '../data/content.js'
 
 // Read from your .env file. See README for how to connect a real form service.
 const ENDPOINT = import.meta.env.VITE_FORM_ENDPOINT
+<<<<<<< HEAD
 const EMAIL = import.meta.env.VITE_CONTACT_EMAIL || 'tervolio.technologies@gmail.com'
+=======
+const EMAIL = import.meta.env.VITE_CONTACT_EMAIL
+>>>>>>> 4fa2ab82fc4df8a023aba5ca3965520bd85e96ff
 
 const EMPTY = { name: '', email: '', service: '', message: '' }
 
@@ -73,9 +77,14 @@ export default function Contact() {
         <div>
           <h2>Tell us about your project</h2>
           <p className="lead">
+<<<<<<< HEAD
           Share what you want to build and which service fits. Even a rough idea is a good place to start.
           </p>
           <a className="contact-email" href={`mailto:${EMAIL}`}>{EMAIL}</a>
+=======
+            Share what you want to build and which service fits. Even a rough idea is a good place to start.
+          </p>
+>>>>>>> 4fa2ab82fc4df8a023aba5ca3965520bd85e96ff
         </div>
 
         <form className="form" onSubmit={onSubmit} noValidate>
